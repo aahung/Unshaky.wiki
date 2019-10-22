@@ -1,0 +1,1 @@
+As far as I know, Karabiner changes the keyboard type of internal keyboard. If you turn on "ignore external keyboard" and Karabiner at the same time, Unshaky will not work. 
